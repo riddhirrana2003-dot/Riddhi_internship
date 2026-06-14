@@ -36,4 +36,4 @@ To create a centralized platform where students can learn C Programming in an ea
 Your Name
 
 ## GitHub Repository
-https://github.com/yourusername/project-name
+https://github.com/riddhirrana2003-dot/Riddhi_internship
